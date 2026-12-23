@@ -10,8 +10,8 @@ const sum = function(numbers) {
   return numbers.reduce((total, num) => total + num, 0);  	
 };
 
-const multiply = function() {
-
+const multiply = function(numbers) {
+  return numbers.reduce((total, num) => total * num, 1);
 };
 
 const power = function() {
